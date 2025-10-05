@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Password Slide</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="viewport">
+    <div class="track" id="track">
+
+      <!-- PAGE 1 -->
+      <section class="page">
+        <div class="card" id="card">
+          <div class="title">???</div>
+          <input class="passDecor" id="pwd" type="text" placeholder="Password" autocomplete="off" />
+          <button class="buttonPassword" id="go">UNLOCK</button>
+        </div>
+      </section>
+  
+      <!-- PAGE 2 -->
+      <section class="page">
+        <div class="slideshow" id="slideshow">
+
+          <div class="slide active">
+            <img src="https://github.com/user-attachments/assets/4a50af6a-1201-40c1-afc0-d0faec49fcd7" alt="Photo 1" />
+            <div class="desc">SCAN FIRST!!</div>
+          </div>
+
+          <div class="slide">
+            <img src="https://github.com/user-attachments/assets/84e84422-5478-49f6-9072-f571ab47e2a1" alt="Photo 2" />
+            <div class="desc">HAPPY GIRLFRIEND DAY!!!</div>
+          </div>
+
+          <div class="slide">
+            <img src="https://github.com/user-attachments/assets/01912ad7-bdf0-4b54-9423-2805b350d9a8" alt="Photo 3" />
+            <div class="desc">ZERO</div>
+          </div>
+
+          <div class="slide">
+            <img src="https://github.com/user-attachments/assets/b8fd1621-8cad-41bc-9c21-9c321f623a84" alt="Photo 4" />
+            <div class="desc">BAO BAO</div>
+          </div>
+
+          <div class="slide">
+            <img src="https://github.com/user-attachments/assets/e7074346-23af-4c02-b848-1e4ec22a3db5" alt="Photo 5" />
+            <div class="desc">CROCODILO</div>
+          </div>
+
+          <div class="slide">
+            <img src="https://github.com/user-attachments/assets/bd82649f-60bd-4381-bbf7-bac78a69dbdb" alt="Photo 6" />
+            <div class="desc">STUDY PROPERLY!!! WE LOVE YOU❤️❤️</div>
+          </div>
+
+          <!-- Arrows -->
+          <button class="arrow left" id="prev">&#10094;</button>
+          <button class="arrow right" id="next">&#10095;</button>
+
+        </div>
+      </section>
+
+    </div>
+  </div>
+  <!-- === AUDIO PLAYER === -->
+  <div class="audio-control" id="audioControl">
+    🎵
+  </div>
+  <audio id="bgAudio" autoplay loop>
+    <source src="https://github.com/user-attachments/files/22707288/Elvis.Presley.-.Can.t.Help.Falling.In.Love.Official.Audio.mp3" type="audio/mpeg">
+  </audio>
+  
+
+  <script src="script.js"></script>
+</body>
+</html>
